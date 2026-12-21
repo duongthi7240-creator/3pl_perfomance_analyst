@@ -56,7 +56,7 @@ Compare providers based on average delivery lead time, estimated shipping fees, 
 - **Data Visualization:** Charts and performance comparisons.
 - **GitHub:** Project documentation and version control.
 
-## . Conclusion
+## 7. Conclusion
 
 This project demonstrates how logistics data can be used to evaluate 3PL performance, identify delivery inefficiencies, and support provider allocation decisions.
 
